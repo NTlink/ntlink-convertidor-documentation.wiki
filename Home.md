@@ -7,3 +7,6 @@ Esta herramienta permite timbrar cualquier tipo de CFDI, así como complementos 
 # Contratación y costos.
 
 # Ambiente de pruebas 
+
+
+# Ambiente producctivo
