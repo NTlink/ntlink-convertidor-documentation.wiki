@@ -16,6 +16,8 @@ Para hacer uso de nuestro convertidor será necesario realice el pago la licenci
 La licencia es única por convertidor Ntlink, en caso de que requiera múltiples instalaciones de este consulte con nuestros ejecutivos los paquetes de licencias. 
 
 
+
+
 # Ambiente de pruebas 
 
 El ambiente de pruebas de NTLink es una entorno diseñado para que desarrolladores y usuarios puedan familiarizarse con el proceso de emisión y timbrado de Comprobantes Fiscales Digitales por Internet (CFDI) en su versión 4.0, sin incurrir en costos simulando escenarios fiscales reales.
@@ -40,6 +42,11 @@ Usuario 2:
     Contraseña WS: Factura.2021*
 ```
 
+Si desea evaluar el Convertidor NTlink puede solicitar le instalemos la versión gratuita de nuestro aplicativo en el siguiente correo: soporte.tecnico@ntlink.com.mx donde uno de nuestros agentes de atención a clientes se pondrá en contacto con usted para acordar la instalación de nuestra versión de pruebas.
 
 
-# Ambiente producctivo
+# Ambiente productivo
+
+Para darte de alta en nuestro servicio y tener tus accesos productivos contáctanos [a través de cualquiera de nuestros canales oficiales](https://github.com/NTlink/ntlink-ws-cfdi-documentation/wiki/8.-Soporte-y-Contacto-%F0%9F%93%9E) coméntanos que eres un desarrollador y nos contactas de nuestra wiki de soporte y un especialista te atenderá a la brevedad. 
+
+
