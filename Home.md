@@ -18,12 +18,12 @@ La licencia es única por convertidor Ntlink, en caso de que requiera múltiples
 
 # Ambiente de pruebas 
 
-El ambiente de pruebas de NTLink es una plataforma diseñada para que desarrolladores y usuarios puedan familiarizarse con el proceso de emisión y timbrado de Comprobantes Fiscales Digitales por Internet (CFDI) en su versión 4.0, sin incurrir en costos simulando escenarios fiscales reales.
+El ambiente de pruebas de NTLink es una entorno diseñado para que desarrolladores y usuarios puedan familiarizarse con el proceso de emisión y timbrado de Comprobantes Fiscales Digitales por Internet (CFDI) en su versión 4.0, sin incurrir en costos simulando escenarios fiscales reales.
 
  Este entorno permite realizar pruebas exhaustivas, asegurando que las integraciones y sistemas funcionen correctamente antes de su implementación en producción.
 
 
-Para acceder al ambiente de pruebas, NTLink proporciona credenciales específicas que facilitan la simulación de escenarios reales. A continuación, se detallan los usuarios disponibles:
+Para acceder al ambiente de pruebas, NTLink proporciona credenciales y RFC específicos que facilitan la simulación de escenarios reales. A continuación, se detallan los usuarios disponibles:
 ```
 Usuario 1:
 
