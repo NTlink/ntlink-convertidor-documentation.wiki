@@ -12,6 +12,24 @@ Coloque las contraseñas de administrador del equipo. ¡Listo el servicio Conver
 
 # Configuraciones.
 
+
+El Convertidor Ntlink sfunciona mediante carpetas en donde se depositarán los txt correspondientes para la generación de los comprobantes deseados. 
+
+Cada una de las carpetas generadas tiene una función específica en el Convertidor Ntlink, las carpetas se pueden vincular o “mapear” de la forma que deseemos en el las dentro de las configuraciones del aplicativo. Por lo que será necesario crear las carpetas siguientes carpetas en la ubicación que se desee. 
+
+## Carpetas
+
+* Entrada: En esta se depositarán los txt que se deseen convertir y timbrar
+* Error: En esta carpeta se depositarán los txt que tengan errores de estructura y/o de validación en el llenado 
+* Respaldo: en esta carpeta una vez timbrados los txt se quedarán guardados para futuras referencias
+* Salida: una vez procesados los archivos txt dentro de esta carpeta encontraremos los archivos XML y PDF de los comprobantes.
+* Cancela: En esta carpeta se depositan los txt de cancelación que se deseen procesar. *
+
+
+![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/carpetillas.gif)
+
+
+
 Abra el icono "Configuración del Servicio" creado en el escritorio para configurar los RFC de los emisores. Para esto hay que dar clic en el botón Agregar Emisor.
 
 Agregue los siguientes datos:
