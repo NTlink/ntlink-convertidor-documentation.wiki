@@ -71,9 +71,11 @@ Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en
 
 ## Operación.
 
-Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para comenzar a procesar el timbrado. Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://ntl1nk.3cx.com.mx:5001/LiveChat81806).
 
-    Explicación sobre la carpeta de entrada:
-    – Se coloca el documento a facturar/timbrar en formato TXT en la carpeta indicada.
-    Descripción del flujo:
-    – El convertidor procesa el archivo de entrada y, tras finalizar, se elimina automáticamente. – En la carpeta de salida se generan dos archivos: uno en formato PDF y otro en formato XML.
+Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para comenzar a procesar el timbrado. Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Ejemplos-de-layout).
+
+ – Se coloca el documento a facturar/timbrar en formato TXT en la carpeta indicada.
+ 
+– El convertidor procesa el archivo de entrada y, tras finalizar,se generan dos archivos: uno en formato PDF y otro en formato XML, en la carpeta SALIDA
+
+![timbrado](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/timbradotxt.gif)
