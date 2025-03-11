@@ -10,6 +10,8 @@ Coloque las contraseñas de administrador del equipo. ¡Listo el servicio Conver
 
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/instala2.gif)
 
+# Configuraciones.
+
 Abra el icono "Configuración del Servicio" creado en el escritorio para configurar los RFC de los emisores. Para esto hay que dar clic en el botón Agregar Emisor.
 
 Agregue los siguientes datos:
