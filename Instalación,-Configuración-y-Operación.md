@@ -28,7 +28,7 @@ Cada una de las carpetas generadas tiene una función específica en el Converti
 
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/carpetillas.gif)
 
-
+# Agrega RFC Emisores
 
 Abra el icono "Configuración del Servicio" creado en el escritorio para configurar los RFC de los emisores. Para esto hay que dar clic en el botón Agregar Emisor.
 
