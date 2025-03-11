@@ -38,6 +38,6 @@ Coloque las contraseñas de administrador del equipo
 
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/instala2.gif)
 
-
+Abra el icono "Configuración del Servicio" creado en el escritorio para configurar los RFC de los emisores. Para esto hay que dar clic en el botón Agregar Emisor
 
 
