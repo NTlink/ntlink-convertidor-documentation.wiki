@@ -1,4 +1,4 @@
-Requisitos sugeridos para la instlación:
+# Requisitos sugeridos para la instlación:
 
 
 * Sistema operativo Windows 32 o 64 bits (Win 7, Win 8, Win 10, Win 11, Win Server 12, Win Server 16, Win Server 2022) 
@@ -9,13 +9,13 @@ Requisitos sugeridos para la instlación:
 
 
 
-Instalación:
+# Instalación:
 
 El Convertidor Ntlink se instala de manera local en el equipo/servidor que usted desee y funciona mediante carpetas en donde se depositarán los txt correspondientes para la generación de los comprobantes deseados. 
 
 Cada una de las carpetas generadas tiene una función específica en el Convertidor Ntlink, las carpetas se pueden vincular o “mapear” de la forma que deseemos en el las dentro de las configuraciones del aplicativo. Por lo que será necesario crear las carpetas siguientes carpetas en la ubicación que se desee. 
 
-Carpetas
+## Carpetas
 
 * Entrada: En esta se depositarán los txt que se deseen convertir y timbrar
 * Error: En esta carpeta se depositarán los txt que tengan errores de estructura y/o de validación en el llenado 
@@ -25,5 +25,9 @@ Carpetas
 
 
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/carpetillas.gif)
+
+# Instalación 
+
+Solicite la instalación a alguno de nuestros expertos o solicite los archivos de instalación  [aquí](https://ntl1nk.3cx.com.mx:5001/LiveChat81806).
 
 
