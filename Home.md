@@ -21,6 +21,8 @@ Esta herramienta permite timbrar cualquier tipo de CFDI, así como complementos 
 
 * Generación de PDF integrado. El convertidor genera y almacena de manera local en su infraestructura los XML y PDF de los CFDIs timbrados por medio de esta herramienta.
 
+![archivos](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/archivos.gif)
+
 * Soporte y Asistencia. Con un equipo dedicado de expertos en fiscalidad y tecnología, NTlink ofrece soporte técnico y asesoramiento fiscal excepcionales. Los usuarios pueden beneficiarse de la asistencia proactiva y de los recursos educativos para maximizar el uso de nuestras herramientas.
 
 # Contratación y costos.
