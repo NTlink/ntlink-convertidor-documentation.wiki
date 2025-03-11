@@ -62,7 +62,7 @@ Para poder iniciar el servicio Convertidor NTLink es necesario cuente con una li
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/licencia.gif)
 
 
-Inicio del Servicio:
+### Inicio del Servicio:
 
 Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en el botón ACTIVAR.
 
