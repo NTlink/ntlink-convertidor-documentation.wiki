@@ -28,7 +28,7 @@ Cada una de las carpetas generadas tiene una función específica en el Converti
 
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/carpetillas.gif)
 
-# Agrega RFC Emisores
+## Agrega RFC Emisores
 
 Abra el icono "Configuración del Servicio" creado en el escritorio para configurar los RFC de los emisores. Para esto hay que dar clic en el botón Agregar Emisor.
 
@@ -55,14 +55,23 @@ Pestaña Archivos:
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/config.gif)
 
 
+## Activación 
+
+Para poder iniciar el servicio Convertidor NTLink es necesario cuente con una licencia de uso. Cada instalación incluye una licencia única. Puedes solicitar licencias para el ambiente de pruebas 💬 [Aquí](https://ntl1nk.3cx.com.mx:5001/LiveChat81806)
+
+![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/licencia.gif)
 
 
 Inicio del Servicio:
 
-    Instrucciones para cerrar y volver a abrir el convertidor, de modo que se visualice el Emisor previamente configurado.
-    Cómo iniciar el servicio haciendo clic en el botón "Iniciar".
+Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en el botón ACTIVAR.
 
-Proceso de Timbrado:
+![inicio](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/iniciar.gif)
+
+
+## Operación.
+
+Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para comenzar a procesar el timbrado. Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://ntl1nk.3cx.com.mx:5001/LiveChat81806).
 
     Explicación sobre la carpeta de entrada:
     – Se coloca el documento a facturar/timbrar en formato TXT en la carpeta indicada.
