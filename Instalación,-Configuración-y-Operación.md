@@ -34,7 +34,7 @@ Abra el icono "Configuración del Servicio" creado en el escritorio para configu
 
 Agregue los siguientes datos:
 
-Pestaña Archivos:
+### Pestaña Archivos:
 * RFCEMISOR: RFC de la razón social que emitirá los CFDI
 * Tipo De Entrada: Plantilla defecto con la que funcionará el convertidor deberá seleccionar Layout NTLink
 * Archivo CER: Certificado correspondiente al Sello Digital
@@ -55,6 +55,20 @@ Pestaña Archivos:
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/config.gif)
 
 
+### Pestaña Cancela
+
+En esta sección se configuran las carpetas que el Convertidor NTLink usará para realizar cancelaciones 
+
+* Entrada: Ruta de la carpeta de donde se tomarán los archivos layout
+* Salida: Ruta de la carpeta de donde se depositarán los XML y PDF timbrados
+* Error: Ruta de la carpeta donde se colocarán los archivos que contengan un error, ya sea de llenado o estructura
+
+### Configuración de envío de email
+
+El Convertidor NTLink tambien permite realizar el envio de los comprobantes timbrdos via email, para ello hay que realizar las configuraciones correspondientes en la pestaña EMAIL
+
+
+
 ## Activación 
 
 Para poder iniciar el servicio Convertidor NTLink es necesario cuente con una licencia de uso. Cada instalación incluye una licencia única. Puedes solicitar licencias para el ambiente de pruebas 💬 [Aquí](https://ntl1nk.3cx.com.mx:5001/LiveChat81806)
@@ -62,15 +76,16 @@ Para poder iniciar el servicio Convertidor NTLink es necesario cuente con una li
 ![Carpetas](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/licencia.gif)
 
 
-### Inicio del Servicio:
+## Inicio del Servicio:
 
-Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en el botón ACTIVAR.
+Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en el botón INICIAR.
 
 ![inicio](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/iniciar.gif)
 
 
-## Operación.
+### Operación.
 
+## Timbrado TXT 
 
 Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para comenzar a procesar el timbrado. Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Ejemplos-de-layout).
 
@@ -79,3 +94,14 @@ Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para
 – El convertidor procesa el archivo de entrada y, tras finalizar,se generan dos archivos: uno en formato PDF y otro en formato XML, en la carpeta SALIDA
 
 ![timbrado](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/timbradotxt.gif)
+
+
+
+## Timbrado Excel
+
+Del mismo modo, el Convertidor NTLink puede realizar el timbrado con un archivo de hoja de cálculo EXCEL (XLSX). Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Ejemplos-de-layout).
+
+ – Se coloca el documento a facturar/timbrar en formato Xlsx en la carpeta indicada.
+ 
+– El convertidor procesa el archivo de entrada y, tras finalizar,se generan dos archivos: uno en formato PDF y otro en formato XML, en la carpeta SALIDA
+
