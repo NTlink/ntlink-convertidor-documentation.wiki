@@ -105,3 +105,5 @@ Del mismo modo, el Convertidor NTLink puede realizar el timbrado con un archivo 
  
 – El convertidor procesa el archivo de entrada y, tras finalizar,se generan dos archivos: uno en formato PDF y otro en formato XML, en la carpeta SALIDA
 
+
+![Excel](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/excel.gif)
