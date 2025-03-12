@@ -85,9 +85,9 @@ Una vez configurada la licencia, para iniciar el servicio habrá que dar clic en
 ![inicio](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/iniciar.gif)
 
 
-### Operación.
+## Funcionamiento.
 
-## Timbrado TXT 
+### Timbrado TXT 
 
 Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para comenzar a procesar el timbrado. Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Ejemplos-de-layout).
 
@@ -99,7 +99,7 @@ Una vez terminadas las configuraciones, el Convertidor NTlink estará listo para
 
 
 
-## Timbrado Excel
+### Timbrado Excel
 
 Del mismo modo, el Convertidor NTLink puede realizar el timbrado con un archivo de hoja de cálculo EXCEL (XLSX). Para ello habrá que generar los archivos Layout y colocarlos en la carpeta de ENTRADA. Consulte la sección  [Ejemplos de Layout](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Ejemplos-de-layout).
 
