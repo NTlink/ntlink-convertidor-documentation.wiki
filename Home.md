@@ -1,4 +1,4 @@
-# ¿Qué es el Convertidor NTLink?
+# ↩️ ¿Qué es el Convertidor NTLink?
 
 El Convertidor NTLink es un software desarrollado por nuestro equipo con el fin de brindar a nuestros clientes una opción adicional para el timbrado masivo de comprobantes, ideal para integrarse con cualquier sistema ERP.
 
