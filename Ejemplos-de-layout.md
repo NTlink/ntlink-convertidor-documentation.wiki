@@ -2,7 +2,7 @@ Bienvenido a la seccion de ejemplos, en esta sección encontrará la base para l
 
 
 
-# Descarga del diccionario de datos NTLInk
+# Descarga del diccionario de datos NTLInk 📖 
 
 Nuestro aplicativo trabaja con plantillas de archivos txt, que al cumplir con la estructura correcta y las validaciones correspondientes, entregan al cliente su XML timbrado y sellado así como la representación gráfica del cfdi (PDF). Cabe mencionar que el Convertidor NTlink permite el timbrado masivo, procesando archivos txt en un tiempo estimado de 5 segundos por archivo.
 
