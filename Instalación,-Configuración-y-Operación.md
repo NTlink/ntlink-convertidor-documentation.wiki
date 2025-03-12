@@ -67,6 +67,8 @@ En esta sección se configuran las carpetas que el Convertidor NTLink usará par
 
 El Convertidor NTLink tambien permite realizar el envio de los comprobantes timbrdos via email, para ello hay que realizar las configuraciones correspondientes en la pestaña EMAIL
 
+![email](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/correo.gif)
+
 
 
 ## Activación 
