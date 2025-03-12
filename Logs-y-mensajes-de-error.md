@@ -16,7 +16,7 @@ En el log se pueden identificar:
 
 Una vez identificado el error, será necesario corregirlo en el txt y volver a realizar el timbrado. 
 
-En caso de errores, consulte los mensajes de error proporcionados para realizar las correcciones necesarias , para ello consulte la sección: [Reglas de validación CFDI](https://github.com/NTlink/ntlink-ws-cfdi-documentation/wiki/Reglas-de-Validaci%C3%B3n-CFDI) donde podrá encontrar los catálogos de errores detallados.
+En caso de errores, consulte los mensajes de error proporcionados para realizar las correcciones necesarias , para ello consulte la sección: [Reglas de validación CFDI](https://github.com/NTlink/ntlink-convertidor-documentation/wiki/Reglas-de-Validaci%C3%B3n-CFDI-%E2%9C%94%EF%B8%8F) donde podrá encontrar los catálogos de errores detallados.
 
 
 
