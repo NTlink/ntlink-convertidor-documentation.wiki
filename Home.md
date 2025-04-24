@@ -29,7 +29,7 @@ Esta herramienta permite timbrar cualquier tipo de CFDI, así como complementos 
 
 Para hacer uso de nuestro convertidor será necesario realice el pago la licencia de este y que además contrate un paquete de timbres (
 
-![Lista de costos NTLINK](https://github.com/NTlink/ntlink-convertidor-documentation/blob/master/images/WEB.jpg)
+
 
 
 La licencia es única por convertidor Ntlink, en caso de que requiera múltiples instalaciones de este consulte con nuestros ejecutivos los paquetes de licencias. 
