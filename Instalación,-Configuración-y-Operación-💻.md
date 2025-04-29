@@ -13,7 +13,7 @@ Coloque las contraseñas de administrador del equipo. ¡Listo el servicio Conver
 # Configuraciones.
 
 
-El Convertidor Ntlink sfunciona mediante carpetas en donde se depositarán los txt correspondientes para la generación de los comprobantes deseados. 
+El Convertidor Ntlink funciona mediante carpetas en donde se depositarán los txt correspondientes para la generación de los comprobantes deseados. 
 
 Cada una de las carpetas generadas tiene una función específica en el Convertidor Ntlink, las carpetas se pueden vincular o “mapear” de la forma que deseemos en el las dentro de las configuraciones del aplicativo. Por lo que será necesario crear las carpetas siguientes carpetas en la ubicación que se desee. 
 
