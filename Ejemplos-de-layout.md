@@ -22,7 +22,7 @@ INGRESO 🧾
 El complemento de factura 4.0 "INGRESO" es simplemente un CFDI de tipo "I" (Ingreso), usado para registrar ventas o prestación de servicios, cumpliendo con los requisitos del SAT en su versión 4.0.
 
 ````
-COMP||00001|43767|04100|I|01|PUE|0|100.56||116.65|MXN|||||Factura|||
+COMP||00001|43767|04100|I|01|PUE|0|100.56||116.65|MXN|||||Factura|||01|
 E|EKU9003173C9|NTLINK PRUEBA|601||||||
 R|XAXX010101000|RAZON SOCIAL CLIENTE|G01|||soporte@ntlink.com.mx|soporte3@ntlink.com.mx|DIRECCION CLIENTE|
 C|1|76111500||1|H87|Pza|Prueba de llenado|100.56|100.56|||||
